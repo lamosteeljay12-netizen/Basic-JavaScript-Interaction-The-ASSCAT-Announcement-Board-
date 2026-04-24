@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Announcement Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page">
+    <div class="card">
+
+      <div class="icon-row">
+        <div class="megaphone">📣</div>
+      </div>
+      <h1>Announcement Board</h1>
+      <p class="subtitle">Share something with everyone!</p>
+
+      <label class="field-label">Your message</label>
+      <input type="text" id="messageInput" placeholder="Type your announcement here..." />
+
+      <button id="postBtn" onclick="postAnnouncement()">
+        Post Announcement
+      </button>
+
+      <hr class="divider" />
+
+      <div class="output-label">Latest Announcement</div>
+      <div id="outputBox" class="empty">Your announcement will appear here...</div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
